@@ -3,9 +3,7 @@
 Kép: img/journey-map.png (FigJam export)
 
 | Szakasz | 1 | 2 | 3 | 4 | 5 |
-
 |---|---|---|---|---|---|
-
 | Cselekvések | Észreveszi, hogy koszos a fürdő vagy jönnek vendégek. | Megkérdezi a párját/lakótársát, ki mit vállal.|Végignézi a lakást, mit kell megcsinálni. |Kitakarítja a rá eső helyiségeket. | Szól a másiknak, hogy kész, elpakolja a szereket. |
 | Gondolatok | „Megint rám marad, vagy ő már felmosott?” | „Nem tudom, mikor volt utoljára vízkőtlenítve.” | „Mi az, ami tényleg sürgős most?” | „Jó lenne haladni, ne tartson egész nap.” |„Végre megvan, remélem nem felejtettünk ki semmit.” |
 | Érzés | Nyomasztó, halogató | Zavarodott, kicsit feszült | Bizonytalan | Fárasztó, de halad | Megkönnyebbült |
