@@ -11,7 +11,7 @@ Eszköz és szélesség: Sammsung 412px
 | Képernyőkép minden lépésről | imgT-01.jpg , imgT-02.jpg , imgT-03.jpg , imgT-04.jpg , imgT-05.jpg , imgT-06.jpg , imgT-07.jpg , imgT-08.jpg | imgS-01.jpg , imgS-02.jpg , imgS-03.jpg , imgS-04.jpg , imgS-05.jpg | imgK-01.jpg , imgK-02.jpg , imgK-03.jpg |
 | 3 dolog, ami működik |Szobákra bontott nézet; vizuális állapotjelző csíkok; gyors pipálás |Egyszerű tisztasági skála; közös háztartás kezelése; átlátható színek |Egyszerű tisztasági skála; közös háztartás kezelése; átlátható színek |
 | 3 dolog, ami nem működik |Egyszerű tisztasági skála; közös háztartás kezelése; átlátható színek |Egyszerű tisztasági skála; közös háztartás kezelése; átlátható színek |Egyszerű tisztasági skála; közös háztartás kezelése; átlátható színek |
-| 2 idézet 1-2 csillagos értékelésekből | | | |
+
 
 ## Minták, amelyeket átveszek
 - helyiségenkénti csoportosítás a Todyból, vizuális tisztasági állapotjelzés a Sweepy-ből, egykoppintásos gyors pipálás a Google Keepből

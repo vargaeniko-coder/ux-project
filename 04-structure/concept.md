@@ -1,20 +1,20 @@
 # 4. lépés · Koncepció
 
-Crazy 8s: img/crazy8s.jpg   ·   Kiválasztva: <n>. doboz (a(z) <m>. dobozzal együtt), mert <ok>
+Crazy 8s: img/crazy8s.jpg   ·  Kiválasztva: [2]. doboz az [7]. dobozzal együtt, mert egyszerre mutatja vizuálisan a helyiségek tisztasági állapotát és engedi egy koppintással rögzíteni a takarítást
 
 ## Értékajánlat
-<Perszóna> számára, aki <szükséglet>,
-<app> egy <mobilapp | reszponzív webes szolgáltatás>,
-amely <az egyetlen dolog, amit csinál>, hogy <az eredmény az ember számára>.
-A <benchmarkom legerősebb versenytársa> megoldással szemben <a különbség>.
+Kis Lilla számára, aki egy pillantással szeretné átlátni, melyik helyiség szorul takarításra anélkül, hogy fejben kellene tartania,
+Fresh Home egy mobilapp 
+amely vizuális tisztasági mutatóval és egykoppintásos pipálással követi a lakás helyiségeinek állapotát, hogy elfelejtett teendők és felesleges kérdezgetés nélkül maradjon rend a lakásban.
+A Sweppy megoldással szemben nincs tele bonyolult beállításokkal és fizetős falakkal, egyetlen koppintással frissíthető.
 
 ## A koncepció egy bekezdésben
-Mit lát először az ember, mi az egyetlen fő útvonal, és mitől más.
+A helyiségek listáját színkódolt tisztasági állapottal, kiválaszt egy szobát -> kipipálja a feladatot -> frissül az állapot és a dátum
 
 ## Amit nem csinál (out of scope)
-1.
-2.
-3.
+1. Bevásárlólista és készletnyilvántartás
+2. Pontgyűjtő versengés / ranglista
+3. Bonyolult naptári időpont-foglalás és riasztások
 
 ## AI-használat ebben a lépésben
-<eszköz · mire · mit változtattam rajta>, vagy: nem használtam
+a feladat megértésében és eligazodásban segített
