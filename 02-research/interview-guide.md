@@ -1,10 +1,10 @@
 # Interjúvezető · 15-20 perc
-Téma: hogyan <feladat> az emberek. Az interjú alatt soha nem említem az appötletemet.
+Téma: hogyan takarítanak egy héten az emberek. Az interjú alatt soha nem említem az appötletemet.
 
-1  Köszönöm, hogy időt szánsz rám. Azt kutatom, hogyan <feladat> az emberek. Nincs rossz válasz.
+1  Köszönöm, hogy időt szánsz rám. Azt kutatom, hogyan hogyan takarítanak egy héten az emberek. Nincs rossz válasz.
 2  Jegyzetelhetek? A nevedet nem írom le. Bármikor abbahagyhatjuk.
-3  Hogyan illeszkedik a <feladat> a heted menetébe?
-4  Meséld el, mi történt, amikor legutóbb <feladat>. Attól a pillanattól, hogy eldöntötted.
+3  Hogyan illeszkedik a takarítás a heted menetébe?
+4  Meséld el, mi történt, amikor legutóbb takarítottál. Attól a pillanattól, hogy eldöntötted.
 5  Mit használtál hozzá? Meg tudod mutatni?         (telefon, papír, egy másik ember)
 6  Hol lett lassú, zavaros vagy bosszantó?          aztán: miért? mi történt utána?
 7  Mit csináltál, hogy megkerüld?                   (kerülőutak)

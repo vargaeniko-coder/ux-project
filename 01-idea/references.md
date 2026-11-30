@@ -1,6 +1,6 @@
 # 1. lépés · Tíz referencia
 
-## A. Versenytársak: amit ma használnak ugyanarra a feladatra (4)
+## A. Versenytársak: amit ma használnak ugyanarra a feladatra
 ### 1. Tody · https://play.google.com/store/apps/details?id=com.looploop.tody
 ![](img/ref-01.png)
 - Mit ad a felhasználómnak: Kiválaszthat szoba/helyszín tipusokat és kiválaszthat feladatokat, azok gyakoríságát és jelenlegi állapotot
@@ -25,7 +25,7 @@
 - Mit veszek át belőle: tetszik hogy van benne kereső
 - Mit kerülnék el: mindent magadnak kell felírni, nincs opció előre készített feladatok közűl választani. csak todo list van
 
-## B. Minták: egy képernyő, amely a feladatom egy részét jól oldja meg (3)
+## B. Minták: egy képernyő, amely a feladatom egy részét jól oldja meg 
 ### 5. Tody · visszaigazolás · https://play.google.com/store/apps/details?id=com.looploop.tody
 ![](img/ref-05.png)
 - A minta: a gyakoriság és az ütemezés
@@ -41,15 +41,15 @@
 - A minta: skála a nehézségre
 - Miért illik az appomhoz: praktikus lehet megjelölni mennyire nehéz vagy egyszerübb a munka folyamat
 
-## C. Vizuális referenciák: szín, betű, képek, hangnem (3)
+## C. Vizuális referenciák: szín, betű, képek, hangnem
 ### 8. Forrest: Stay Focused · https://play.google.com/store/apps/details?id=cc.forestapp
 ![](img/ref-08.png)
-- Mi illik a felhasználóimhoz:
+- Mi illik a felhasználóimhoz: tetszenek a színek és a kedves családias, játékos hangulat
 
 ### 9. My Calendar · https://play.google.com/store/apps/details?id=com.popularapp.periodcalendar
 ![](img/ref-09.png)
-- Mi illik a felhasználóimhoz:
+- Mi illik a felhasználóimhoz: könnyen használható saját izlésre szabható kinézet
 
-### 10. <Forrás> · <link>
-![](img/ref-10.png)
-- Mi illik a felhasználóimhoz:
+### 10. Tody · https://play.google.com/store/apps/details?id=com.looploop.tody
+![](img/ref-06.png)
+- Mi illik a felhasználóimhoz: a kis rajzok és skálák egyszerüvé teszik az értelmezést 
