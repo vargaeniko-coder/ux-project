@@ -1,6 +1,6 @@
 # Fresh Home : A házimunka rendszerezése, praktikussá tétele egyedűl és több emberrel együtt élők számára
 
-Hallgató: Varga Enikő ·  Platform: Android á
+Hallgató: Varga Enikő ·  Platform: Android
 
 Figma tervfájl: https://www.figma.com/board/bCXPsbcS9tcDia8hwoGvX7/Fresh-Home---Kutat%C3%A1s?node-id=0-1&t=z9fgshfrZuivlqUx-1
 
