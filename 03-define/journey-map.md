@@ -1,6 +1,6 @@
 # Journey map · ma, az appom előtt
 
-Kép: img/journey-map.png (FigJam export)
+Kép: img/journey-map.png
 
 | Szakasz | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|

@@ -12,5 +12,4 @@ Navigációs minta: tab bar, mert a 3 fő nézet – Helyiségek, Mai teendők, 
 | 06 | Háztartás / Beállítások | Lakótárs/pár meghívása kóddal, értesítések ki/be, profil |
 
 A fő útvonal user flow-ja: img/user-flow.png
-Megtervezett állapotok: betöltés (01 Helyiségek) · üres (01 Helyiségek – még nincs szoba) · hiba (03 Mentés – üres név) · siker (02 Helyiség – feladat kipipálva)
 Drótvázak (Figma 03 Wireframes oldal): img/wireframes.png
